@@ -2,5 +2,5 @@ homepage: "https://noxtag.com/"
 documentation: "https://noxtag.com/tools/ga4-ecommerce-checker/"
 versions:
   # Latest version first. sha = the commit in this repo that contains template.tpl.
-  - sha: REPLACE_WITH_COMMIT_SHA
+  - sha: 29de66ac85c314ebc19ff2bbf877227dc817be3d
     changeNotes: Initial release.
